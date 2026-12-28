@@ -372,3 +372,5 @@ pytest -q
 ## License
 
 [MIT](LICENSE) © 2026 Kyoungsoo Kim
+
+Made by Kyoungsoo Kim, who leads [NOICE STUDIO](https://noice.kr/en/), an architectural design studio in Seoul.
